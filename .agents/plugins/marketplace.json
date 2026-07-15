@@ -1,0 +1,20 @@
+{
+  "name": "ethorx-internal",
+  "interface": {
+    "displayName": "Ethorx Internal"
+  },
+  "plugins": [
+    {
+      "name": "ethorx-agentops",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ethorx-agentops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

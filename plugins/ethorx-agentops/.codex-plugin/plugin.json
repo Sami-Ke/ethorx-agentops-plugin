@@ -1,0 +1,29 @@
+{
+  "name": "ethorx-agentops",
+  "version": "0.2.0",
+  "description": "Project-scoped EthorX AgentOps access for Codex, backed by remote MCP and the user's own AI account.",
+  "author": {
+    "name": "EthorX",
+    "url": "https://ethorx.com"
+  },
+  "homepage": "https://agentops.ethorx.com/app",
+  "license": "UNLICENSED",
+  "keywords": ["agentops", "project-management", "mcp", "seo", "ethorx"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "EthorX AgentOps",
+    "shortDescription": "Work safely inside one assigned EthorX project.",
+    "longDescription": "Connect Codex to assigned EthorX projects through project-scoped remote MCP. Read approved repository context and reports, run non-destructive checks, and keep each project conversation isolated.",
+    "developerName": "EthorX",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read"],
+    "websiteURL": "https://agentops.ethorx.com/app",
+    "defaultPrompt": [
+      "Open my selected project and summarize its current context.",
+      "Read the project brief and help me draft the requested content.",
+      "Show the latest project health report."
+    ],
+    "brandColor": "#155EEF"
+  },
+  "mcpServers": "./.mcp.json"
+}

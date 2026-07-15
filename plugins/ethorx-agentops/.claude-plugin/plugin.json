@@ -1,0 +1,14 @@
+{
+  "name": "ethorx-agentops",
+  "version": "0.2.0",
+  "description": "Project-scoped EthorX AgentOps access for Claude Code, backed by remote MCP and the user's own AI account.",
+  "author": {
+    "name": "EthorX",
+    "url": "https://ethorx.com"
+  },
+  "homepage": "https://agentops.ethorx.com/app",
+  "license": "UNLICENSED",
+  "keywords": ["agentops", "project-management", "mcp", "seo", "ethorx"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

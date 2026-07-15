@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ethorx-internal",
+  "description": "Internal EthorX plugins for project-scoped AgentOps access.",
+  "owner": {
+    "name": "EthorX"
+  },
+  "plugins": [
+    {
+      "name": "ethorx-agentops",
+      "description": "Use an operator's own Claude account with project-scoped EthorX AgentOps tools.",
+      "author": {
+        "name": "EthorX"
+      },
+      "category": "productivity",
+      "source": "./plugins/ethorx-agentops",
+      "homepage": "https://agentops.ethorx.com/app"
+    }
+  ]
+}
