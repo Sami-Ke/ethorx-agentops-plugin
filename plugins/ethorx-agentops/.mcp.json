@@ -1,16 +1,8 @@
 {
   "mcpServers": {
-    "ethorx-agentops-12bet": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote@latest", "https://mcp-12bet.ethorx.com/mcp"]
-    },
-    "ethorx-agentops-rsmc": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote@latest", "https://mcp-rsmc.ethorx.com/mcp"]
-    },
-    "ethorx-agentops-jiaduobao": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote@latest", "https://mcp-jiaduobao.ethorx.com/mcp"]
+    "ethorx-agentops": {
+      "type": "http",
+      "url": "https://mcp.ethorx.com/mcp"
     }
   }
 }
