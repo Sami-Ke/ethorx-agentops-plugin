@@ -1,6 +1,15 @@
 # EthorX AgentOps plugin
 
-Connect Codex or Claude Code to project-scoped EthorX AgentOps tools through Cloudflare Managed OAuth. The operator uses their own AI account and model; this repository contains only the connector manifests and operating skill, not AgentOps core code, project content, or credentials.
+Install the single, membership-scoped EthorX AgentOps Core connector for Codex
+or Claude Code. The operator uses their own AI account and model; this repository
+contains only the plugin manifests and operating skill, not AgentOps core code,
+project content, or credentials.
+
+The plugin uses the clients' native Streamable HTTP and OAuth support for:
+
+```text
+https://mcp.ethorx.com/mcp
+```
 
 ## Codex
 
@@ -16,12 +25,11 @@ claude plugin marketplace add Sami-Ke/ethorx-agentops-plugin
 claude plugin install ethorx-agentops@ethorx-internal
 ```
 
-Available connectors:
+After installation, explicitly select Authenticate/Login for `ethorx-agentops`
+from the MCP server list. Loading the plugin must not open a browser on its own.
+Installing the plugin never grants project access; `list_projects` returns only
+active AgentOps memberships. Keep each conversation on one selected project.
 
-- `ethorx-agentops-12bet`
-- `ethorx-agentops-rsmc`
-- `ethorx-agentops-jiaduobao`
-
-Installing this plugin does not grant access to any project. Each operator must be allowlisted on the corresponding Cloudflare MCP Portal and complete OAuth on first use. Use one project connector per conversation.
-
-Repository access is read-only. The current release does not include WordPress, Webflow, another CMS, external publishing, project-structure mutation, or arbitrary command execution.
+Repository access is read-only. Core can save and submit versioned internal copy
+deliverables, but it cannot publish externally, mutate project structure, or run
+arbitrary commands.

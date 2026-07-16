@@ -1,7 +1,7 @@
 {
   "name": "ethorx-agentops",
-  "version": "0.2.0",
-  "description": "Project-scoped EthorX AgentOps access for Codex, backed by remote MCP and the user's own AI account.",
+  "version": "0.6.1",
+  "description": "One EthorX AgentOps MCP connection with membership-scoped project access for Codex.",
   "author": {
     "name": "EthorX",
     "url": "https://ethorx.com"
@@ -12,16 +12,17 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "EthorX AgentOps",
-    "shortDescription": "Work safely inside one assigned EthorX project.",
-    "longDescription": "Connect Codex to assigned EthorX projects through project-scoped remote MCP. Read approved repository context and reports, run non-destructive checks, and keep each project conversation isolated.",
+    "shortDescription": "Work safely across your assigned EthorX projects.",
+    "longDescription": "Connect Codex once to EthorX AgentOps, list only assigned projects, and keep revision-bound context, repository reads, safe health checks, versioned Malaysia or Thailand copy, review submission, and progress readback membership-scoped while each conversation stays on one project.",
     "developerName": "EthorX",
     "category": "Productivity",
-    "capabilities": ["Interactive", "Read"],
+    "capabilities": ["Interactive", "Read", "Write"],
     "websiteURL": "https://agentops.ethorx.com/app",
     "defaultPrompt": [
       "Open my selected project and summarize its current context.",
       "Read the project brief and help me draft the requested content.",
-      "Show the latest project health report."
+      "Show the latest project health report.",
+      "Show my versioned copy deliverables and their review status."
     ],
     "brandColor": "#155EEF"
   },

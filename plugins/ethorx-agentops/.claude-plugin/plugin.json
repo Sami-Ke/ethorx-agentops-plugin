@@ -1,7 +1,7 @@
 {
   "name": "ethorx-agentops",
-  "version": "0.2.0",
-  "description": "Project-scoped EthorX AgentOps access for Claude Code, backed by remote MCP and the user's own AI account.",
+  "version": "0.6.1",
+  "description": "One EthorX AgentOps MCP connection with membership-scoped project access for Claude Code.",
   "author": {
     "name": "EthorX",
     "url": "https://ethorx.com"
